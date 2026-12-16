@@ -56,14 +56,14 @@ function ContactPage() {
                 <div className="contact-info-icon"><Icon name="mapPin" size={20} /></div>
                 <div>
                   <div className="contact-info-label">Office</div>
-                  <div className="contact-info-val">2125 Biscayne Blvd, Ste 204<br />Miami, FL 33137</div>
+                  <div className="contact-info-val">702 Heritage Ridge Dr<br />Monroe, GA 30655</div>
                 </div>
               </div>
               <div className="contact-info-item">
                 <div className="contact-info-icon"><Icon name="phone" size={20} /></div>
                 <div>
                   <div className="contact-info-label">Phone</div>
-                  <div className="contact-info-val">+1 (305) 697-9121</div>
+                  <div className="contact-info-val">+1 (678) 629-2334</div>
                 </div>
               </div>
               <div className="contact-info-item">

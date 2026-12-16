@@ -87,53 +87,47 @@ export const WHAT_WE_HAVE_DONE = [
 
 export const TEAM = [
   {
-    name: "Randall Smith",
+    name: "Austin Bowen",
     role: "CEO",
-    bio: "Randall leads DigitWise's company vision, partnerships, and startup-focused growth strategy.",
+    bio: "Austin leads DigitWise's company vision, partnerships, and startup-focused growth strategy.",
   },
-  // {
-  //   name: "Jay Huang",
-  //   role: "CTO",
-  //   bio: "Jay is a ex-Toptal full-stack developer and published Node.js author who brings senior engineering experience to DigitWise's architecture, reliability, and delivery standards.",
-  //   linkLabel: "Read Node.js post",
-  //   profileUrl: "https://www.toptal.com/developers/nodejs/node-js-error-handling",
-  // },
+  {
+    name: "Jay Huang",
+    role: "CTO",
+    bio: "Jay is a ex-Toptal full-stack developer and published Node.js author who brings senior engineering experience to DigitWise's architecture, reliability, and delivery standards.",
+    // linkLabel: "Read Node.js post",
+    // profileUrl: "https://www.toptal.com/developers/nodejs/node-js-error-handling",
+  },
+  {
+    name: "James Ming",
+    role: "Co-founder",
+    bio: "James oversees financial strategy and people operations, ensuring DigitWise runs efficiently while fostering a culture of excellence and innovation.",
+  },
   {
     name: "Alex Jun",
     role: "Co-founder",
     bio: "Alex drives the company's growth strategy and client relationships, combining business acumen with a passion for delivering technology-driven outcomes.",
   },
   {
-    name: "James Ming",
-    role: "CFO & HR Manager",
-    bio: "James oversees financial strategy and people operations, ensuring DigitWise runs efficiently while fostering a culture of excellence and innovation.",
-  },
-  {
     name: "Saburo Suzuki",
     role: "Developer",
     bio: "Saburo is a ex-Toptal developer with 15 years of full-stack web experience, bringing proven delivery across modern front-end, back-end, cloud, testing, and API systems.",
-    linkLabel: "Connect Profile",
-    profileUrl: "https://www.toptal.com/developers/resume/saburo-suzuki",
+    // linkLabel: "Connect Profile",
+    // profileUrl: "https://www.toptal.com/developers/resume/saburo-suzuki",
   },
   {
     name: "Hong Zheng",
     role: "Developer",
     bio: "Hong is a ex-Toptal senior full-stack developer and architect with 15+ years of experience building enterprise-grade applications, cloud-backed platforms, and reliable business systems.",
-    linkLabel: "Connect Profile",
-    profileUrl: "https://www.toptal.com/developers/resume/hong-zheng",
+    // linkLabel: "Connect Profile",
+    // profileUrl: "https://www.toptal.com/developers/resume/hong-zheng",
   },
   {
     name: "Po-Chun Yu",
     role: "Developer",
     bio: "Po-Chun is a ex-Toptal software developer with strong experience in back-end systems, microservices, .NET, Java, Docker, databases, and production-level problem solving.",
-    linkLabel: "Connect Profile",
-    profileUrl: "https://www.toptal.com/developers/resume/po-chun-yu",
-  },
-  {
-    name: "Sidney Otuga",
-    role: "Recruiter",
-    bio: "Sidney is an experienced technology recruiter skilled at identifying, attracting, and connecting top talent with the right opportunities.",
-    linkLabel: "Connect Profile",
+    // linkLabel: "Connect Profile",
+    // profileUrl: "https://www.toptal.com/developers/resume/po-chun-yu",
   },
 ];
 
