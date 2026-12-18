@@ -15,7 +15,6 @@ function Footer({ setPage }) {
             </div>
             <p className="footer-tagline">
               If the world offers no new opportunities, create your own.<br />
-              Miami, FL · digitwise.org
             </p>
           </div>
           <div>
