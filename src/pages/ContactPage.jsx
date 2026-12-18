@@ -63,7 +63,7 @@ function ContactPage() {
                 <div className="contact-info-icon"><Icon name="phone" size={20} /></div>
                 <div>
                   <div className="contact-info-label">Phone</div>
-                  <div className="contact-info-val">+1 (678) 629-2334</div>
+                  <div className="contact-info-val">+1 (678) 487-7556</div>
                 </div>
               </div>
               <div className="contact-info-item">
