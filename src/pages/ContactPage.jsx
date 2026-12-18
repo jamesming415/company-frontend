@@ -52,13 +52,13 @@ function ContactPage() {
           </div>
           <div className="contact-grid">
             <div>
-              <div className="contact-info-item">
+              {/* <div className="contact-info-item">
                 <div className="contact-info-icon"><Icon name="mapPin" size={20} /></div>
                 <div>
                   <div className="contact-info-label">Office</div>
                   <div className="contact-info-val">702 Heritage Ridge Dr<br />Monroe, GA 30655</div>
                 </div>
-              </div>
+              </div> */}
               <div className="contact-info-item">
                 <div className="contact-info-icon"><Icon name="phone" size={20} /></div>
                 <div>

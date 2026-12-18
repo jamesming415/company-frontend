@@ -33,9 +33,9 @@ function Footer({ setPage }) {
           <div>
             <div className="footer-col-title">Contact</div>
             <EmailLink className="footer-link" />
-            <p className="footer-link" style={{ cursor: "default" }}>+1 (678) 629-2334</p>
-            <p className="footer-link" style={{ cursor: "default" }}>702 Heritage Ridge Dr</p>
-            <p className="footer-link" style={{ cursor: "default" }}>Monroe, GA 30655</p>
+            <p className="footer-link" style={{ cursor: "default" }}>+1 (678) 487-7556</p>
+            {/* <p className="footer-link" style={{ cursor: "default" }}>702 Heritage Ridge Dr</p>
+            <p className="footer-link" style={{ cursor: "default" }}>Monroe, GA 30655</p> */}
           </div>
         </div>
         <div className="footer-bottom">
