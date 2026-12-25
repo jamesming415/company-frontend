@@ -11,7 +11,7 @@ function AboutPage({ setPage }) {
               <div className="section-label">Our Story</div>
               <h2 className="section-h2">Built by <span>Technologists</span>,<br />for Businesses</h2>
               <p style={{ color: "var(--muted)", marginBottom: 20, lineHeight: 1.8 }}>
-                DigitWise LLC was founded by professionals who believed technology should be an enabler — not a bottleneck. Based in Miami, FL, we serve clients across industries with a commitment to practical, impactful IT solutions.
+                DigitWise LLC was founded by professionals who believed technology should be an enabler — not a bottleneck. Based in Monroe, GA, we serve clients across industries with a commitment to practical, impactful IT solutions.
               </p>
               <p style={{ color: "var(--muted)", lineHeight: 1.8 }}>
                 Our mission is to democratize access to enterprise-grade technology expertise. Whether you're a startup scaling fast or an established company modernizing your stack, we're the partner that grows with you.
