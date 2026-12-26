@@ -87,24 +87,24 @@ export const WHAT_WE_HAVE_DONE = [
 
 export const TEAM = [
   {
-    name: "Austin Bowen",
+    name: "Jay.H",
     role: "CEO",
-    bio: "Austin leads DigitWise's company vision, partnerships, and startup-focused growth strategy.",
+    bio: "Jay leads DigitWise's company vision, partnerships, and startup-focused growth strategy.",
   },
   {
-    name: "Jay Huang",
+    name: "Spencer.D",
     role: "CTO",
-    bio: "Jay is a ex-Toptal full-stack developer and published Node.js author who brings senior engineering experience to DigitWise's architecture, reliability, and delivery standards.",
+    bio: "Spencer is a ex-Toptal full-stack developer and published Node.js author who brings senior engineering experience to DigitWise's architecture, reliability, and delivery standards.",
     // linkLabel: "Read Node.js post",
     // profileUrl: "https://www.toptal.com/developers/nodejs/node-js-error-handling",
   },
   {
-    name: "James Ming",
+    name: "James.M",
     role: "Co-founder",
     bio: "James oversees financial strategy and people operations, ensuring DigitWise runs efficiently while fostering a culture of excellence and innovation.",
   },
   {
-    name: "Alex Jun",
+    name: "Alex.J",
     role: "Co-founder",
     bio: "Alex drives the company's growth strategy and client relationships, combining business acumen with a passion for delivering technology-driven outcomes.",
   },
