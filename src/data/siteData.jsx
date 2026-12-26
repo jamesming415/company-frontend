@@ -102,6 +102,13 @@ export const TEAM = [
     bio: "James oversees financial strategy and people operations, ensuring DigitWise runs efficiently while fostering a culture of excellence and innovation.",
   },
   {
+    name: "Spencer.D",
+    role: "CTO",
+    bio: "Spencer is a ex-Toptal full-stack developer and published Node.js author who brings senior engineering experience to DigitWise's architecture, reliability, and delivery standards.",
+    // linkLabel: "Read Node.js post",
+    // profileUrl: "https://www.toptal.com/developers/nodejs/node-js-error-handling",
+  },
+  {
     name: "Saburo Suzuki",
     role: "Developer",
     bio: "Saburo is a ex-Toptal developer with 15 years of full-stack web experience, bringing proven delivery across modern front-end, back-end, cloud, testing, and API systems.",
