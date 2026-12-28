@@ -34,7 +34,7 @@ function Footer({ setPage }) {
             <EmailLink className="footer-link" />
             <p className="footer-link" style={{ cursor: "default" }}>+1 (678) 487-7556</p>
             {/* <p className="footer-link" style={{ cursor: "default" }}>702 Heritage Ridge Dr</p>
-            <p className="footer-link" style={{ cursor: "default" }}>Monroe, GA 30655</p> */}
+            <p className="footer-link" style={{ cursor: "default" }}>Miami, FL 30655</p> */}
           </div>
         </div>
         <div className="footer-bottom">
