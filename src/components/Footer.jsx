@@ -14,7 +14,7 @@ function Footer({ setPage }) {
               <span style={{ fontFamily: "var(--font-head)", fontWeight: 800, fontSize: "1.2rem", color: "var(--text)" }}>DigitWise LLC</span>
             </div>
             <p className="footer-tagline">
-              If the world offers no new opportunities, create your own.<br />
+              The secret to doing anything is believing that you can do it. If you believe strongly enough that you can do something, you can do it. Anything. As long as you believe in yourself.<br />
             </p>
           </div>
           <div>
