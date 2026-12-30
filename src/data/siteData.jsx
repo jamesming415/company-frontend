@@ -104,7 +104,7 @@ export const TEAM = [
   {
     name: "Spencer.D",
     role: "CTO",
-    bio: "Spencer is a ex-Toptal full-stack developer and published Node.js author who brings senior engineering experience to DigitWise's architecture, reliability, and delivery standards.",
+    bio: "Spencer is an ex-Toptal full-stack developer and published Node.js author who brings senior engineering experience to DigitWise's architecture, reliability, and delivery standards.",
     // linkLabel: "Read Node.js post",
     // profileUrl: "https://www.toptal.com/developers/nodejs/node-js-error-handling",
   },
